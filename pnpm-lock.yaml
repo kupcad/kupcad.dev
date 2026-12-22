@@ -13,28 +13,28 @@ importers:
     dependencies:
       '@astrojs/svelte':
         specifier: ^9.1.7
-        version: 9.1.7(@types/node@26.6.12)(astro@7.5.2(@types/node@26.6.12)(yaml@2.9.1))(svelte@5.62.0)(typescript@6.0.3)(yaml@2.9.1)
+        version: 9.1.7(@types/node@26.6.12)(astro@7.5.2(@types/node@26.6.12)(yaml@2.9.1))(svelte@5.63.0)(typescript@6.0.3)(yaml@2.9.1)
       '@fontsource-variable/geist':
         specifier: ^5.3.1
         version: 5.3.1
       '@kupcad/files':
-        specifier: ^0.1.18
-        version: 0.1.18(svelte@5.62.0)
+        specifier: ^0.1.19
+        version: 0.1.19(svelte@5.63.0)
       '@kupcad/playground':
-        specifier: ^0.1.18
-        version: 0.1.18(svelte@5.62.0)
+        specifier: ^0.1.19
+        version: 0.1.19(svelte@5.63.0)
       '@kupcad/protocol':
-        specifier: ^0.1.18
-        version: 0.1.18
+        specifier: ^0.1.19
+        version: 0.1.19
       '@kupcad/ui':
-        specifier: ^0.1.18
-        version: 0.1.18(svelte@5.62.0)
+        specifier: ^0.1.19
+        version: 0.1.19(svelte@5.63.0)
       astro:
         specifier: ^7.5.2
         version: 7.5.2(@types/node@26.6.12)(yaml@2.9.1)
       svelte:
-        specifier: ^5.62.0
-        version: 5.62.0
+        specifier: ^5.63.0
+        version: 5.63.0
     devDependencies:
       '@astrojs/check':
         specifier: ^0.9.12
@@ -44,7 +44,7 @@ importers:
         version: 1.66.1
       '@testing-library/svelte':
         specifier: ^5.4.2
-        version: 5.4.2(svelte@5.62.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1))(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1)))
+        version: 5.4.2(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1))(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1)))
       '@types/node':
         specifier: ^26.6.12
         version: 26.6.12
@@ -53,7 +53,7 @@ importers:
         version: 31.3.0
       oxfmt:
         specifier: 0.83.0
-        version: 0.83.0(@astrojs/compiler-rs@0.6.0)(svelte@5.62.0)
+        version: 0.83.0(@astrojs/compiler-rs@0.6.0)(svelte@5.63.0)
       oxlint:
         specifier: 1.98.0
         version: 1.98.0
@@ -65,10 +65,10 @@ importers:
         version: 1.1.2(prettier@3.10.3)
       prettier-plugin-svelte:
         specifier: ^4.2.0
-        version: 4.2.0(prettier@3.10.3)(svelte@5.62.0)
+        version: 4.2.0(prettier@3.10.3)(svelte@5.63.0)
       svelte-check:
         specifier: ^4.8.1
-        version: 4.8.1(picomatch@4.0.7)(svelte@5.62.0)(typescript@6.0.3)
+        version: 4.8.1(picomatch@4.0.7)(svelte@5.63.0)(typescript@6.0.3)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -641,37 +641,37 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@kupcad/editor@0.1.18':
-    resolution: {integrity: sha512-SiLlzlXIVMvr+5lQKnamPeVX7Q59qp5JKlpvMoFlVMphMMgcHncUETqvzO6tGOT4yZhvRocCGT5361/GKxwMDQ==}
+  '@kupcad/editor@0.1.19':
+    resolution: {integrity: sha512-6J85BgL0EDVCVnfAIsuPNdFjBjKvLImXRr76HrwVVKMtpTnDT1qKlxJjPrgRO1ZYWenxG6MhlbbyqdA6cY/dMA==}
     peerDependencies:
       svelte: ^5.57.2
     peerDependenciesMeta:
       svelte:
         optional: true
 
-  '@kupcad/files@0.1.18':
-    resolution: {integrity: sha512-YXseNAiW95SH2w6bbGJfGf9/lhLEgqEoP24055Ddz4dqSR5tRZJoj0WfKmLKfbk7EyFqqybx9TxwRUFq+qXQIQ==}
+  '@kupcad/files@0.1.19':
+    resolution: {integrity: sha512-7d1IOVJ259EQCVmDQQR5NWOCBQEGmZT1b8/Zz3OotwwxivAU6/fE5qSJ2bOSyZhUqOWXOCdbwsE6tDaKTl4pxw==}
     peerDependencies:
       svelte: ^5.57.2
 
-  '@kupcad/playground@0.1.18':
-    resolution: {integrity: sha512-N+Dt47xWlJBoR2b5jLRPko0ZwH2H5NwOpU+pr+ol1lNZ85xbFazVaUhyZnAAUwSbn3w3+Hb6zunHmIGoNE93DA==}
+  '@kupcad/playground@0.1.19':
+    resolution: {integrity: sha512-n8sa9tWaDdEeaw8+j0V9MUa92q63iHH6ZmStg/lOVe+pZFVY3vs3isVMbxBM93WzXBrMn/eQHbsr5sjlOtdNOA==}
     peerDependencies:
       svelte: ^5.57.2
 
-  '@kupcad/protocol@0.1.18':
-    resolution: {integrity: sha512-ZIdzLY8XoE9KIfCibLTW157w29qAR+UdPosKNnD+LTrm3OpANb8qjysrBGSS/rcRzYh93Z8rCEmxIeU7Y0snvA==}
+  '@kupcad/protocol@0.1.19':
+    resolution: {integrity: sha512-Ux/heHPMwbNYuhks+bFtInTDpHq/97OrPeQc6lSKRW/edw0sXotCL8ikcc0YNV3dr1av3ZdDciXe4uRJEAFNdw==}
 
-  '@kupcad/ui@0.1.18':
-    resolution: {integrity: sha512-kOwmBJl12k8wuvjxvaIwz+JCEZwm5WdiRr49Y9e/itjA5wmk+gXX18nFQglCZIwkLZyZe4ix3hwu0f0kif4ZgQ==}
+  '@kupcad/ui@0.1.19':
+    resolution: {integrity: sha512-fTB6dn8baZs/lUq+tUthBbDbMHENUO51MHIDu4xmq/J4QXoDTLCCFTAWbpirpEBObi6m3zS7tnMVZl+OfFplmA==}
     peerDependencies:
       svelte: ^5.57.2
     peerDependenciesMeta:
       svelte:
         optional: true
 
-  '@kupcad/wasm@0.1.18':
-    resolution: {integrity: sha512-D0Ektu0E3HYHLQC7pph9bedTdCW+JdlAMTUOykzeRapqVaDNHEVLT+EwkudRxb9Tn19jxvqpmBgv7z4nlKw6IQ==}
+  '@kupcad/wasm@0.1.19':
+    resolution: {integrity: sha512-CyMnloooTmv5uagnj9dctZQf7otjRyQUJABNPrdfgM6P+DiYfM+4YR80izS21izsUqsYme42PUJVEboOpEK5Gw==}
 
   '@lezer/common@1.5.7':
     resolution: {integrity: sha512-3+3PN+M/3xSjrlQz8/wBPOl+JYGJ+G37ZszHfnhphFwj41qPUPxsz4WEic3ZyVpL23rX1qefaGqz0lA7jGUqwg==}
@@ -1814,8 +1814,8 @@ packages:
   magic-string@0.30.21:
     resolution: {integrity: sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==}
 
-  magic-string@1.5.1:
-    resolution: {integrity: sha512-moag5MKy0yEu7j9XCuhob2sKCCnflNEAS3hIDi1Pra8zmU+V+A2rLXYzIvibdYWyAXW6ZPhYBMcgGsweR+uEWA==}
+  magic-string@1.5.2:
+    resolution: {integrity: sha512-2qRBu+k3e4ZLm5+37y3SCuyZTKnb0wu+yl31AHzCOS18Ys4KU4KRhcVb07LEGwiU7biGuHR1Bc6bWlovOUByaA==}
 
   magicast@0.5.5:
     resolution: {integrity: sha512-UicdXN8zQ3JHlxVq+28afMXPr1z7WNY6+7EJnzTdQWkTAlMLF5fNCCKxJHBQwGaNGR11581EiQmQzx73+MvszA==}
@@ -2163,8 +2163,8 @@ packages:
       svelte: ^3.55 || ^4.0.0 || ^5.0.0
       typescript: ^4.9.4 || ^5.0.0 || ^6.0.0 || ^7.1.0-0 || ^7.1.1-0
 
-  svelte@5.62.0:
-    resolution: {integrity: sha512-L1nb+G4M1A5+1K6SPoCyTlW7wXLnt8TtwZQ9s2bUFetWw1ydMzMFpjeQNuGPetUfkV54c4z9IBw1Yf/2ZrvIzA==}
+  svelte@5.63.0:
+    resolution: {integrity: sha512-tCXMsu5zRW6DY8VEoHUhC+FQrrq9zNWW0/TijEaP4RJVYildSl2M5MwWtYyE+NPBS45/sI571jeT6OGDH5Ts5Q==}
     engines: {node: '>=18'}
 
   svgo@4.1.0:
@@ -2806,22 +2806,22 @@ snapshots:
       '@oslojs/encoding': 1.1.0
       clsx: 2.1.1
 
-  '@astrojs/svelte-renderer@0.1.3(svelte@5.62.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1))':
+  '@astrojs/svelte-renderer@0.1.3(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1))':
     dependencies:
       '@astrojs/runtime': 0.1.4
-      svelte: 5.62.0
+      svelte: 5.63.0
       vitefu: 1.1.4(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1))
     transitivePeerDependencies:
       - vite
 
-  '@astrojs/svelte@9.1.7(@types/node@26.6.12)(astro@7.5.2(@types/node@26.6.12)(yaml@2.9.1))(svelte@5.62.0)(typescript@6.0.3)(yaml@2.9.1)':
+  '@astrojs/svelte@9.1.7(@types/node@26.6.12)(astro@7.5.2(@types/node@26.6.12)(yaml@2.9.1))(svelte@5.63.0)(typescript@6.0.3)(yaml@2.9.1)':
     dependencies:
       '@astrojs/internal-helpers': 0.14.0
-      '@astrojs/svelte-renderer': 0.1.3(svelte@5.62.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1))
-      '@sveltejs/vite-plugin-svelte': 7.3.3(svelte@5.62.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1))
+      '@astrojs/svelte-renderer': 0.1.3(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1))
+      '@sveltejs/vite-plugin-svelte': 7.3.3(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1))
       astro: 7.5.2(@types/node@26.6.12)(yaml@2.9.1)
-      svelte: 5.62.0
-      svelte2tsx: 0.7.65(svelte@5.62.0)(typescript@6.0.3)
+      svelte: 5.63.0
+      svelte2tsx: 0.7.65(svelte@5.63.0)(typescript@6.0.3)
       typescript: 6.0.3
       vite: 8.4.4(@types/node@26.6.12)(yaml@2.9.1)
     transitivePeerDependencies:
@@ -2852,7 +2852,7 @@ snapshots:
       '@astrojs/runtime': 0.1.4
       common-ancestor-path: 2.0.0
       devalue: 6.0.4
-      magic-string: 1.5.1
+      magic-string: 1.5.2
       rolldown: 1.4.0
       smol-toml: 1.9.1
       vite: 8.4.4(@types/node@26.6.12)(yaml@2.9.1)
@@ -3196,7 +3196,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.3
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@kupcad/editor@0.1.18(svelte@5.62.0)':
+  '@kupcad/editor@0.1.19(svelte@5.63.0)':
     dependencies:
       '@codemirror/autocomplete': 6.20.4
       '@codemirror/commands': 6.11.2
@@ -3208,37 +3208,37 @@ snapshots:
       '@codemirror/search': 6.7.3
       '@codemirror/state': 6.7.6
       '@codemirror/view': 6.44.3
-      '@kupcad/protocol': 0.1.18
+      '@kupcad/protocol': 0.1.19
       '@lezer/highlight': 1.2.5
     optionalDependencies:
-      svelte: 5.62.0
+      svelte: 5.63.0
 
-  '@kupcad/files@0.1.18(svelte@5.62.0)':
+  '@kupcad/files@0.1.19(svelte@5.63.0)':
     dependencies:
-      '@kupcad/protocol': 0.1.18
-      svelte: 5.62.0
+      '@kupcad/protocol': 0.1.19
+      svelte: 5.63.0
 
-  '@kupcad/playground@0.1.18(svelte@5.62.0)':
+  '@kupcad/playground@0.1.19(svelte@5.63.0)':
     dependencies:
-      '@kupcad/editor': 0.1.18(svelte@5.62.0)
-      '@kupcad/protocol': 0.1.18
-      '@kupcad/ui': 0.1.18(svelte@5.62.0)
-      '@kupcad/wasm': 0.1.18
-      svelte: 5.62.0
+      '@kupcad/editor': 0.1.19(svelte@5.63.0)
+      '@kupcad/protocol': 0.1.19
+      '@kupcad/ui': 0.1.19(svelte@5.63.0)
+      '@kupcad/wasm': 0.1.19
+      svelte: 5.63.0
 
-  '@kupcad/protocol@0.1.18': {}
+  '@kupcad/protocol@0.1.19': {}
 
-  '@kupcad/ui@0.1.18(svelte@5.62.0)':
+  '@kupcad/ui@0.1.19(svelte@5.63.0)':
     dependencies:
-      '@kupcad/protocol': 0.1.18
+      '@kupcad/protocol': 0.1.19
       three: 0.187.0
       three-mesh-bvh: 0.10.1(three@0.187.0)
     optionalDependencies:
-      svelte: 5.62.0
+      svelte: 5.63.0
 
-  '@kupcad/wasm@0.1.18':
+  '@kupcad/wasm@0.1.19':
     dependencies:
-      '@kupcad/protocol': 0.1.18
+      '@kupcad/protocol': 0.1.19
 
   '@lezer/common@1.5.7': {}
 
@@ -3559,10 +3559,10 @@ snapshots:
 
   '@sveltejs/load-config@0.2.4': {}
 
-  '@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.62.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1))':
+  '@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1))':
     dependencies:
       obug: 3.0.0
-      svelte: 5.62.0
+      svelte: 5.63.0
       vite: 8.4.4(@types/node@26.6.12)(yaml@2.9.1)
       vitefu: 1.1.4(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1))
 
@@ -3577,15 +3577,15 @@ snapshots:
       picocolors: 1.1.1
       pretty-format: 27.5.1
 
-  '@testing-library/svelte-core@1.1.3(svelte@5.62.0)':
+  '@testing-library/svelte-core@1.1.3(svelte@5.63.0)':
     dependencies:
-      svelte: 5.62.0
+      svelte: 5.63.0
 
-  '@testing-library/svelte@5.4.2(svelte@5.62.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1))(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1)))':
+  '@testing-library/svelte@5.4.2(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1))(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1)))':
     dependencies:
       '@testing-library/dom': 10.4.2
-      '@testing-library/svelte-core': 1.1.3(svelte@5.62.0)
-      svelte: 5.62.0
+      '@testing-library/svelte-core': 1.1.3(svelte@5.63.0)
+      svelte: 5.63.0
     optionalDependencies:
       vite: 8.4.4(@types/node@26.6.12)(yaml@2.9.1)
       vitest: 5.1.2(@types/node@26.6.12)(jsdom@31.3.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1))
@@ -3634,7 +3634,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
-      magic-string: 1.5.1
+      magic-string: 1.5.2
     optionalDependencies:
       vite: 8.4.4(@types/node@26.6.12)(yaml@2.9.1)
 
@@ -3768,7 +3768,7 @@ snapshots:
       html-escaper: 3.0.3
       http-cache-semantics: 4.3.0
       jsonc-parser: 3.3.1
-      magic-string: 1.5.1
+      magic-string: 1.5.2
       magicast: 0.5.5
       mri: 1.2.0
       mrmime: 2.0.1
@@ -4192,7 +4192,7 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  magic-string@1.5.1:
+  magic-string@1.5.2:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
@@ -4280,7 +4280,7 @@ snapshots:
       regex: 6.1.0
       regex-recursion: 6.0.2
 
-  oxfmt@0.83.0(@astrojs/compiler-rs@0.6.0)(svelte@5.62.0):
+  oxfmt@0.83.0(@astrojs/compiler-rs@0.6.0)(svelte@5.63.0):
     dependencies:
       tinypool: 2.2.0
     optionalDependencies:
@@ -4304,7 +4304,7 @@ snapshots:
       '@oxfmt/binding-win32-arm64-msvc': 0.83.0
       '@oxfmt/binding-win32-ia32-msvc': 0.83.0
       '@oxfmt/binding-win32-x64-msvc': 0.83.0
-      svelte: 5.62.0
+      svelte: 5.63.0
 
   oxlint@1.98.0:
     optionalDependencies:
@@ -4373,10 +4373,10 @@ snapshots:
       prettier: 3.10.3
       sass-formatter: 0.8.0
 
-  prettier-plugin-svelte@4.2.0(prettier@3.10.3)(svelte@5.62.0):
+  prettier-plugin-svelte@4.2.0(prettier@3.10.3)(svelte@5.63.0):
     dependencies:
       prettier: 3.10.3
-      svelte: 5.62.0
+      svelte: 5.63.0
 
   prettier@3.10.3: {}
 
@@ -4590,7 +4590,7 @@ snapshots:
     dependencies:
       s.color: 0.0.15
 
-  svelte-check@4.8.1(picomatch@4.0.7)(svelte@5.62.0)(typescript@6.0.3):
+  svelte-check@4.8.1(picomatch@4.0.7)(svelte@5.63.0)(typescript@6.0.3):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@sveltejs/load-config': 0.2.4
@@ -4598,19 +4598,19 @@ snapshots:
       fdir: 6.5.0(picomatch@4.0.7)
       picocolors: 1.1.1
       sade: 1.8.1
-      svelte: 5.62.0
+      svelte: 5.63.0
       typescript: 6.0.3
     transitivePeerDependencies:
       - picomatch
 
-  svelte2tsx@0.7.65(svelte@5.62.0)(typescript@6.0.3):
+  svelte2tsx@0.7.65(svelte@5.63.0)(typescript@6.0.3):
     dependencies:
       dedent-js: 1.0.1
       scule: 1.3.0
-      svelte: 5.62.0
+      svelte: 5.63.0
       typescript: 6.0.3
 
-  svelte@5.62.0:
+  svelte@5.63.0:
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@jridgewell/sourcemap-codec': 1.6.0
@@ -4786,7 +4786,7 @@ snapshots:
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
-      magic-string: 1.5.1
+      magic-string: 1.5.2
       obug: 3.0.0
       picomatch: 4.0.7
       std-env: 4.3.0
