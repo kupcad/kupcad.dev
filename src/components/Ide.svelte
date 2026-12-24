@@ -957,9 +957,9 @@
       </p>
     {:else if storage}
       <p class="storage">
-        {storage.used}{#if storage.mayClear}<br /><span title={MAY_CLEAR}>
-            May be cleared if space runs low
-          </span>{/if}
+        {storage.used}{#if storage.mayClear}
+          <br /><span title={MAY_CLEAR}>May be cleared if space runs low</span>
+        {/if}
       </p>
     {/if}
   </nav>
